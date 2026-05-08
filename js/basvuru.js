@@ -105,7 +105,7 @@ form.addEventListener('submit', async (e) => {
     fileUploadArea.style.borderColor = '';
   } catch (error) {
     console.error('Başvuru gönderme hatası:', error);
-    alert('Başvuru gönderilirken bir hata oluştu. Lütfen tekrar deneyin.');
+    alert('Hata: ' + error.message + '\n\nKod: ' + error.code);
   } finally {
     submitBtn.classList.remove('btn-loading');
     submitBtn.innerHTML = '<span>BAŞVURUYU GÖNDER</span>';
